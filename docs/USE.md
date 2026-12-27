@@ -1,15 +1,15 @@
 # 下载和导入 · Using the library
 
-[返回图录](../README.md)　 ·　v1.0.0　 ·　[编号表](../data/assets.csv)
+[返回图录](../README.md)　 ·　[下载 v1.0.0](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.0)　 ·　[编号表](../data/assets.csv)
 
 1. 在对应分类的图册里选资产。记下编号和英文标识。分类压缩包内包含该组的源文件、游戏网格、可用的碰撞代理与逐件索引。
-2. 按用途取一份共用资源。游戏项目取 `00_Game_Maps.zip`，Blender 编辑取 `00_Blender_Maps.zip`。只需下载一次。
+2. 按用途取一份共用资源。游戏项目取 [00_Game_Maps.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Game_Maps.zip)，Blender 编辑取 [00_Blender_Maps.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Blender_Maps.zip)。只需下载一次。
 3. 把分类包和共用资源包解压到同一个空目录，让各包的 `Briarwick/` 文件夹合并。所有包内的同名许可和出处文件内容相同。使用默认的“解压到压缩包同名目录”时，请把解压出的各个 `Briarwick/` 合并到一起。
-4. 需要带骨骼和动作的雏鸡、母鸡、公鸡时，单独下载 `22_Flock_Animated.zip`，里面的 GLB 和工程已嵌入贴图。三者分别有 30、31、30 个动作条目，另附 Clips 事件数据。
+4. 需要带骨骼和动作的雏鸡、母鸡、公鸡时，单独下载 [22_Flock_Animated.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/22_Flock_Animated.zip)，里面的 GLB 和工程已嵌入贴图。三者分别有 30、31、30 个动作条目，另附 Clips 事件数据。
 
 ## 打开 500 号紫水晶洞
 
-解压 `20_Minerals.zip` 和所需的共用包后，目录应类似下图。
+解压 [20_Minerals.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/20_Minerals.zip) 和所需的共用包后，目录应类似下图。
 
 ```text
 Briarwick/

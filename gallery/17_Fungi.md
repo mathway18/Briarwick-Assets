@@ -4,6 +4,8 @@
 
 逐件图来自 Blender 实渲，点击图片可看大图。本组还提供背面图。
 
+**下载本组**　[17_Fungi.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/17_Fungi.zip)　＋　[游戏贴图](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Game_Maps.zip) 或 [Blender 材质](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Blender_Maps.zip)　·　[解压说明](../docs/USE.md)
+
 ## 410 – 418
 
 | 项目 · Asset | 项目 · Asset | 项目 · Asset |
