@@ -4,7 +4,7 @@
 
 为剑与魔法世界准备的村庄与野外素材。点击实渲图查看大图，点击下方分类查看全部带编号的单件图。英文名与模型文件名一致。
 
-**[下载资产包](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.0)**　 ·　[导入指南](docs/USE.md)　 ·　[按编号查找](data/assets.csv)　 ·　[SHA-256](data/SHA256SUMS.txt)
+**[下载全库 ZIP · 含离线图录](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/Briarwick-Full-v1.0.1.zip)**　 ·　[v1.0.1 说明](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.1)　 ·　[导入指南](docs/USE.md)　 ·　[按编号查找](data/assets.csv)　 ·　[SHA-256](data/SHA256SUMS.txt)
 
 | 林地 · Woodlands | 村庄 · Village | 采集 · Foraging | 遗物 · Relics |
 |:---:|:---:|:---:|:---:|
@@ -14,9 +14,11 @@
 
 ## 如何取用
 
+**整库**　[下载 1.46 GiB 完整包](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/Briarwick-Full-v1.0.1.zip)，解压后双击 `Briarwick/index.html`。可按编号、中文名或英文标识检索，切换视角并导出个人审核记录。以下为按需下载选项。
+
 **游戏项目**　[共用贴图](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Game_Maps.zip) ＋ 任意分类包。　 **编辑源文件**　[Blender 材质](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Blender_Maps.zip) ＋ 任意分类包。
 
-共用资源只需下载一次。将压缩包内的 `Briarwick/` 合并到同一目录。GitHub 的 Code → Download ZIP 包含图册与索引，三维模型在 [Releases](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.0)。
+共用资源只需下载一次。将压缩包内的 `Briarwick/` 合并到同一目录。GitHub 的 Code → Download ZIP 包含图册与索引，三维模型在 [Releases](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.1)。17 号分类使用 v1.0.1 修订包，其余分包沿用 v1.0.0。
 
 需要活物时可单独下载 [鸡群动画包](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/22_Flock_Animated.zip)，内含雏鸡、母鸡和公鸡的骨架、动作与嵌入贴图的 GLB。
 
@@ -31,7 +33,7 @@
 | 335–359 | [乔木与林冠 · Canopy](gallery/14_Canopy.md) | 25 | [113.5 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/14_Canopy.zip) |
 | 360–384 | [林下与湿地 · Wetland](gallery/15_Wetland.md) | 25 | [41.7 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/15_Wetland.zip) |
 | 385–409 | [野花与魔药 · Wildflowers](gallery/16_Wildflowers.md) | 25 | [37.3 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/16_Wildflowers.zip) |
-| 410–434 | [菌菇与地衣 · Fungi](gallery/17_Fungi.md) | 25 | [44.7 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/17_Fungi.zip) |
+| 410–434 | [菌菇与地衣 · Fungi](gallery/17_Fungi.md) | 25 | [45.4 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/17_Fungi.zip) |
 | 435–459 | [野果与种实 · Fruit](gallery/18_Fruit.md) | 25 | [32.7 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/18_Fruit.zip) |
 | 460–484 | [枯木与树根 · Deadwood](gallery/19_Deadwood.md) | 25 | [72.0 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/19_Deadwood.zip) |
 | 485–509 | [地貌与矿脉 · Minerals](gallery/20_Minerals.md) | 25 | [85.1 MiB](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/20_Minerals.zip) |
@@ -59,4 +61,4 @@
 
 自制资产采用 [CC BY 4.0](LICENSE.md)，允许署名后商用与修改。第三方纹理底材和 HDR 环境光来自 [Poly Haven](CREDITS.md)，原始素材保留 CC0。资产用 AI 辅助的程序化建模流程在 Blender 中制作，审核图为三维模型实渲。
 
-A collection of 534 fantasy and village props. Select any gallery above for numbered previews. Get a category pack and its shared maps from [Releases](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.0). See the [English quick start](docs/USE.md#english-quick-start), [machine-readable index](data/assets.json) and [credit information](LICENSE.md).
+A collection of 534 fantasy and village props. Select any gallery above for numbered previews. Download the [full kit](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/Briarwick-Full-v1.0.1.zip) with an offline gallery or use individual category packs plus their shared maps. See the [English quick start](docs/USE.md#english-quick-start), [machine-readable index](data/assets.json) and [credit information](LICENSE.md).

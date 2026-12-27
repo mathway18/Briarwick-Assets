@@ -1,122 +1,152 @@
 {
- "00_Game_Maps.zip": {
-  "bytes": 228664907,
-  "sha256": "27e88ef2cd33cb4bfe5b41b694819a5d2a2115be8626b002f6faf86c67833368",
-  "files": 196
- },
- "00_Blender_Maps.zip": {
-  "bytes": 195447309,
-  "sha256": "537903cffad44e6f18e48a52e6c719e632547d142fec9c9e763874f07ddf1b41",
-  "files": 103
- },
- "22_Flock_Animated.zip": {
-  "bytes": 82918013,
-  "sha256": "a4e1a34c549cac1ee591aa3e6369b8657612aa0b2c68cc71593416f98f998c8d",
-  "files": 14
- },
  "01_Village.zip": {
   "bytes": 23524018,
   "sha256": "19950baad5b5dc337093bfe86cb08233820fd9400f5f5e2c305eb93736a5d8a9",
-  "files": 55
+  "files": 55,
+  "tag": "v1.0.0"
  },
  "02_Tavern.zip": {
   "bytes": 35333093,
   "sha256": "6acfca4dcbde54e37ab1cb62731d0e441b28e2b3a253e4401404fae5e88e4b08",
-  "files": 300
+  "files": 300,
+  "tag": "v1.0.0"
  },
  "03_Woodland.zip": {
   "bytes": 130314001,
   "sha256": "ca55b6fbdd6f41e28c289d8ad24bc14edf86931842f6a00f8eed38d77767a170",
-  "files": 253
+  "files": 253,
+  "tag": "v1.0.0"
  },
  "04_Provisions.zip": {
   "bytes": 20804994,
   "sha256": "934053a0a8489c9a57a4a32117737e2ea7c7c2f4b810c40e302646baf954751d",
-  "files": 146
+  "files": 146,
+  "tag": "v1.0.0"
  },
  "05_Storage.zip": {
   "bytes": 25080126,
   "sha256": "3c3aea3b19f1d7744850dff4e2fdad994fb804d2ee53a82fb2b69425bb9afc45",
-  "files": 188
+  "files": 188,
+  "tag": "v1.0.0"
  },
  "06_Kitchen.zip": {
   "bytes": 14999747,
   "sha256": "d51e8d32a661737f48d77f209aefadfb0cd6fd542f3957dd0488b630572b31d4",
-  "files": 147
+  "files": 147,
+  "tag": "v1.0.0"
  },
  "07_Housewares.zip": {
   "bytes": 23870666,
   "sha256": "093262110fa6270226259afbd73a9a21f78c265ce25f718d8f5d4983a016dcd5",
-  "files": 163
+  "files": 163,
+  "tag": "v1.0.0"
  },
  "08_Forge.zip": {
   "bytes": 13739384,
   "sha256": "71e93e8365fd1fcc18a73c35cc2c72514948b89d31d2f18932b77dd8e807a2a1",
-  "files": 151
+  "files": 151,
+  "tag": "v1.0.0"
  },
  "09_Farm.zip": {
   "bytes": 39283282,
   "sha256": "1a9342255faa2703d8abb80b8531dac2a316581c8ce10ae7f67f2e18c9bf9107",
-  "files": 156
+  "files": 156,
+  "tag": "v1.0.0"
  },
  "10_Market.zip": {
   "bytes": 29043410,
   "sha256": "3da25c5b5075a9481553b197422cc06cca6fee5ffc1091862cf7f025a7ee4268",
-  "files": 166
+  "files": 166,
+  "tag": "v1.0.0"
  },
  "11_River.zip": {
   "bytes": 33404780,
   "sha256": "30a2e639413909cabe41da9bd53b4e35e7cab6a0622d1ecfadb1721db18e9e4b",
-  "files": 163
+  "files": 163,
+  "tag": "v1.0.0"
  },
  "12_Apothecary.zip": {
   "bytes": 30118589,
   "sha256": "44cb3e35e4e0cb5c6a3ed14e390f32d02e95c679aeb03dc0cbb0cf620b2c2d1d",
-  "files": 148
+  "files": 148,
+  "tag": "v1.0.0"
  },
  "13_Yard.zip": {
   "bytes": 34157593,
   "sha256": "9913d083999ef20a6fef45aceb9de51f55f58d70bde54e2c1b0205a08e265b08",
-  "files": 170
+  "files": 170,
+  "tag": "v1.0.0"
  },
  "14_Canopy.zip": {
   "bytes": 119001384,
   "sha256": "a6fadf1afa84d3f16d67fbcb9d104a39d5833ba3a817b60dac80504cc9e6759d",
-  "files": 227
+  "files": 227,
+  "tag": "v1.0.0"
  },
  "15_Wetland.zip": {
   "bytes": 43722728,
   "sha256": "c6b20339336918ba317f3277a4e53c73feba2d909f825ccc26a0b43e7ded747f",
-  "files": 202
+  "files": 202,
+  "tag": "v1.0.0"
  },
  "16_Wildflowers.zip": {
   "bytes": 39114797,
   "sha256": "ea710a2c9abed78fac462b681407442fabe1cd80edf74723ee3b99c8bff2d2d0",
-  "files": 202
+  "files": 202,
+  "tag": "v1.0.0"
  },
  "17_Fungi.zip": {
-  "bytes": 46904260,
-  "sha256": "31c8e8c7ac3c9b9fb999eeb836908882d5ca518e11ee18d659d3600e51a470a4",
-  "files": 202
+  "bytes": 47576271,
+  "sha256": "9390788dad16961acb49683d5ad252d6d63087a40cdc18b42caaecfd96c6c8d5",
+  "files": 202,
+  "tag": "v1.0.1"
  },
  "18_Fruit.zip": {
   "bytes": 34317690,
   "sha256": "0ffd9a4be98cb5d6d09d95441aab0a5e7f64932a64a19523aca225752ec3cd73",
-  "files": 202
+  "files": 202,
+  "tag": "v1.0.0"
  },
  "19_Deadwood.zip": {
   "bytes": 75547985,
   "sha256": "864072bcd4dc34d7828d316818d79dcc543577edd894e0e3ec01ff42cfa2edb7",
-  "files": 227
+  "files": 227,
+  "tag": "v1.0.0"
  },
  "20_Minerals.zip": {
   "bytes": 89226612,
   "sha256": "f9344d7e7b7b8ee6da01618c4015f0b68e4a0705763ca2b6d902f584f44306bc",
-  "files": 219
+  "files": 219,
+  "tag": "v1.0.0"
  },
  "21_Relics.zip": {
   "bytes": 80612645,
   "sha256": "b5c8e5963ffbe4e4fb9217eff780c89a3263e31037b14265f90e39efa27c575b",
-  "files": 216
+  "files": 216,
+  "tag": "v1.0.0"
+ },
+ "00_Game_Maps.zip": {
+  "bytes": 228664907,
+  "sha256": "27e88ef2cd33cb4bfe5b41b694819a5d2a2115be8626b002f6faf86c67833368",
+  "files": 196,
+  "tag": "v1.0.0"
+ },
+ "00_Blender_Maps.zip": {
+  "bytes": 195447309,
+  "sha256": "537903cffad44e6f18e48a52e6c719e632547d142fec9c9e763874f07ddf1b41",
+  "files": 103,
+  "tag": "v1.0.0"
+ },
+ "22_Flock_Animated.zip": {
+  "bytes": 82918013,
+  "sha256": "a4e1a34c549cac1ee591aa3e6369b8657612aa0b2c68cc71593416f98f998c8d",
+  "files": 14,
+  "tag": "v1.0.0"
+ },
+ "Briarwick-Full-v1.0.1.zip": {
+  "bytes": 1568225575,
+  "sha256": "731ac3484b3d1ff5411f9febfb6f167420e8042a6bc08a54772dbe9f7a775b6a",
+  "files": 4907,
+  "tag": "v1.0.1"
  }
 }

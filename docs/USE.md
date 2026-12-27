@@ -1,6 +1,10 @@
 # 下载和导入 · Using the library
 
-[返回图录](../README.md)　 ·　[下载 v1.0.0](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.0)　 ·　[编号表](../data/assets.csv)
+[返回图录](../README.md)　 ·　[下载完整版](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/Briarwick-Full-v1.0.1.zip)　 ·　[版本说明](https://github.com/mathway18/Briarwick-Assets/releases/tag/v1.0.1)　 ·　[编号表](../data/assets.csv)
+
+**整库使用**　下载 [Briarwick-Full-v1.0.1.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/Briarwick-Full-v1.0.1.zip)，解压后用桌面浏览器打开 `Briarwick/index.html`。模型、渲染预览、全部贴图和动画都在里面。请勿在压缩包内部直接打开网页。
+
+**按分类使用**
 
 1. 在对应分类的图册里选资产。记下编号和英文标识。分类压缩包内包含该组的源文件、游戏网格、可用的碰撞代理与逐件索引。
 2. 按用途取一份共用资源。游戏项目取 [00_Game_Maps.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Game_Maps.zip)，Blender 编辑取 [00_Blender_Maps.zip](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.0/00_Blender_Maps.zip)。只需下载一次。
@@ -36,6 +40,6 @@ Briarwick/
 
 ## English quick start
 
-Choose a numbered category pack. Extract it and either **00_Game_Maps.zip** for glTF or **00_Blender_Maps.zip** for Blender into the same directory. Merge their Briarwick folders. Keep the relative paths intact. Each English key identifies matching .blend, .gltf and .bin files. The animated flock in pack 22 works independently. All dimensions are metric. Configure LOD distances, vertex colour, alpha mask and two-sided shading in your own engine.
+The [full library](https://github.com/mathway18/Briarwick-Assets/releases/download/v1.0.1/Briarwick-Full-v1.0.1.zip) includes an offline gallery and all assets. After extraction, open Briarwick/index.html. For a smaller download, choose a numbered category pack. Extract it and either **00_Game_Maps.zip** for glTF or **00_Blender_Maps.zip** for Blender into the same directory. Merge their Briarwick folders. Keep the relative paths intact. Each English key identifies matching .blend, .gltf and .bin files. The animated flock in pack 22 works independently. All dimensions are metric. Configure LOD distances, vertex colour, alpha mask and two-sided shading in your own engine.
 
 [许可与署名](../LICENSE.md)　 ·　[资源来源](../CREDITS.md)
