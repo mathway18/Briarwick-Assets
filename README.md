@@ -1,0 +1,54 @@
+# Briarwick Assets　荆棘溪谷
+
+**534 件独立资产　·　21 个分类　·　Blender / glTF 2.0　·　[CC BY 4.0](LICENSE.md)**
+
+为剑与魔法世界准备的村庄与野外素材。点击实渲图查看大图，点击下方分类查看全部带编号的单件图。英文名与模型文件名一致。
+
+[全部编号表](data/assets.csv)　 ·　[使用说明](docs/USE.md)　 ·　[资源与授权](CREDITS.md)
+
+| 林地 · Woodlands | 村庄 · Village | 采集 · Foraging | 遗物 · Relics |
+|:---:|:---:|:---:|:---:|
+| [![337 空腹牧场栎](views/337_HollowCrown.jpg)](views/337_HollowCrown.jpg)<br>**337 空腹牧场栎**<br><code>HollowCrown</code> | [![001 旧橡木酒桶](views/001_CellarCask.jpg)](views/001_CellarCask.jpg)<br>**001 旧橡木酒桶**<br><code>CellarCask</code> | [![410 红伞疣斑菌](views/410_ScarletAmanita.jpg)](views/410_ScarletAmanita.jpg)<br>**410 红伞疣斑菌**<br><code>ScarletAmanita</code> | [![522 古星盘封印](views/522_StarLock.jpg)](views/522_StarLock.jpg)<br>**522 古星盘封印**<br><code>StarLock</code> |
+| [![349 河柳伐头林](views/349_HeronWillow.jpg)](views/349_HeronWillow.jpg)<br>**349 河柳伐头林**<br><code>HeronWillow</code> | [![005 公鸡](views/005_Rooster.jpg)](views/005_Rooster.jpg)<br>**005 公鸡**<br><code>Rooster</code> | [![500 紫水晶洞](views/500_VioletVug.jpg)](views/500_VioletVug.jpg)<br>**500 紫水晶洞**<br><code>VioletVug</code> | [![513 盘根誓剑](views/513_RootboundBlade.jpg)](views/513_RootboundBlade.jpg)<br>**513 盘根誓剑**<br><code>RootboundBlade</code> |
+| [![359 星果圣树](views/359_StarfallTree.jpg)](views/359_StarfallTree.jpg)<br>**359 星果圣树**<br><code>StarfallTree</code> | [![287 铜制蒸馏器](views/287_Alembic.jpg)](views/287_Alembic.jpg)<br>**287 铜制蒸馏器**<br><code>Alembic</code> | [![401 余烬心](views/401_EmberHeart.jpg)](views/401_EmberHeart.jpg)<br>**401 余烬心**<br><code>EmberHeart</code> | [![534 星轨遗环](views/534_MeridianGate.jpg)](views/534_MeridianGate.jpg)<br>**534 星轨遗环**<br><code>MeridianGate</code> |
+
+## 图册索引
+
+**335–534** 为第二批，附正反两面图片。**001–334** 为村庄原有资产。编号按物件统计，分级、碰撞和动作不重复计件。
+
+### 野外与古道 · The wilds
+
+| 编号 | 图册 · Gallery | 件数 | 文件包 |
+|:---|:---|---:|:---|
+| 335–359 | [乔木与林冠 · Canopy](gallery/14_Canopy.md) | 25 | `14_Canopy.zip` |
+| 360–384 | [林下与湿地 · Wetland](gallery/15_Wetland.md) | 25 | `15_Wetland.zip` |
+| 385–409 | [野花与魔药 · Wildflowers](gallery/16_Wildflowers.md) | 25 | `16_Wildflowers.zip` |
+| 410–434 | [菌菇与地衣 · Fungi](gallery/17_Fungi.md) | 25 | `17_Fungi.zip` |
+| 435–459 | [野果与种实 · Fruit](gallery/18_Fruit.md) | 25 | `18_Fruit.zip` |
+| 460–484 | [枯木与树根 · Deadwood](gallery/19_Deadwood.md) | 25 | `19_Deadwood.zip` |
+| 485–509 | [地貌与矿脉 · Minerals](gallery/20_Minerals.md) | 25 | `20_Minerals.zip` |
+| 510–534 | [古道与遗物 · Relics](gallery/21_Relics.md) | 25 | `21_Relics.zip` |
+
+### 新手村 · The village
+
+| 编号 | 图册 · Gallery | 件数 | 文件包 |
+|:---|:---|---:|:---|
+| 001–008 | [样品与农禽 · Village](gallery/01_Village.md) | 8 | `01_Village.zip` |
+| 009–054 | [酒馆与旅舍 · Tavern](gallery/02_Tavern.md) | 46 | `02_Tavern.zip` |
+| 055–094 | [树木与野生植物 · Woodland](gallery/03_Woodland.md) | 40 | `03_Woodland.zip` |
+| 095–118 | [果蔬与膳食 · Provisions](gallery/04_Provisions.md) | 24 | `04_Provisions.zip` |
+| 119–142 | [仓储与运输 · Storage](gallery/05_Storage.md) | 24 | `05_Storage.zip` |
+| 143–166 | [厨房与餐具 · Kitchen](gallery/06_Kitchen.md) | 24 | `06_Kitchen.zip` |
+| 167–190 | [起居与手艺 · Housewares](gallery/07_Housewares.md) | 24 | `07_Housewares.zip` |
+| 191–214 | [铁匠与装备 · Forge](gallery/08_Forge.md) | 24 | `08_Forge.zip` |
+| 215–238 | [农田与牧场 · Farm](gallery/09_Farm.md) | 24 | `09_Farm.zip` |
+| 239–262 | [市集与街巷 · Market](gallery/10_Market.md) | 24 | `10_Market.zip` |
+| 263–286 | [河岸与林地 · River](gallery/11_River.md) | 24 | `11_River.zip` |
+| 287–310 | [药铺与冒险 · Apothecary](gallery/12_Apothecary.md) | 24 | `12_Apothecary.zip` |
+| 311–334 | [院落与地表散件 · Yard](gallery/13_Yard.md) | 24 | `13_Yard.zip` |
+
+## 许可和说明
+
+自制资产采用 [CC BY 4.0](LICENSE.md)，允许署名后商用与修改。第三方纹理底材和 HDR 环境光来自 [Poly Haven](CREDITS.md)，原始素材保留 CC0。资产用 AI 辅助的程序化建模流程在 Blender 中制作，审核图为三维模型实渲。
+
+A collection of 534 fantasy and village props. Select any gallery above for numbered previews. See the [English quick start](docs/USE.md#english-quick-start), [machine-readable index](data/assets.json) and [credit information](LICENSE.md).
